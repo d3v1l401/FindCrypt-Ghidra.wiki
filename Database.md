@@ -11,3 +11,7 @@ The database is a binary file, as such, a hexadecimal editor may be best suitabl
 | BufferSize (4)   | IsCompressed (1) |
 |Buffer _(BufferSize * sizeof(char))_     | 
 | [.. EntryCount--]     | 
+
+The numbers next to the names are the byte sizes of the field on the file.
+
+If the number starts with "0x" it has to be considered a constant instead.
